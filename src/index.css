@@ -1,0 +1,264 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== THEME VARIABLES ===== */
+:root {
+  --bg-main: #0b0f19;
+  --bg-card: #111827;
+  --border-color: #1f2937;
+
+  --text-main: #e5e7eb;
+  --text-muted: #9ca3af;
+
+  --accent: #38bdf8;
+
+  --max-width: 1100px;
+}
+
+/* ===== BASE ===== */
+body {
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.6;
+}
+
+/* ===== GLOBAL ELEMENTS ===== */
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  opacity: 0.85;
+}
+
+h1 {
+  font-size: 2.5rem;
+}
+
+p {
+  color: var(--text-muted);
+  max-width: 700px;
+}
+
+/* ===== LAYOUT HELPERS ===== */
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 100px 20px;
+}
+/* ===== NAVBAR ===== */
+.navbar {
+  position: sticky;
+  top: 0;
+  background-color: rgba(11, 15, 25, 0.8);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--border-color);
+  z-index: 100;
+}
+
+.nav-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links li {
+  cursor: pointer;
+  color: var(--text-muted);
+}
+
+.nav-links li:hover {
+  color: var(--text-main);
+}
+/* ===== HERO ===== */
+.hero {
+  padding: 120px 20px;
+}
+
+.hero-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.accent {
+  color: var(--accent);
+}
+
+.hero-subtitle {
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 20px;
+}
+
+.primary-btn,
+.secondary-btn {
+  padding: 12px 22px;
+  font-size: 0.95rem;
+  border-radius: 6px;
+  cursor: pointer;
+  border: none;
+}
+
+.primary-btn {
+  background-color: var(--accent);
+  color: #020617;
+}
+
+.secondary-btn {
+  background-color: transparent;
+  color: var(--text-main);
+  border: 1px solid var(--border-color);
+}
+
+.secondary-btn:hover {
+  background-color: var(--bg-card);
+}
+/* ===== PROJECTS SECTION ===== */
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+/* CARD */
+.project-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  padding: 30px;
+  border-radius: 12px;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--accent);
+}
+
+/* TYPE LABEL */
+.project-type {
+  display: inline-block;
+  font-size: 0.7rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 15px;
+}
+
+/* TITLE */
+.project-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+}
+
+/* DESCRIPTION */
+.project-card p {
+  margin-bottom: 20px;
+}
+
+/* TECH TAGS */
+.project-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.project-tech span {
+  font-size: 0.75rem;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background-color: #020617;
+  border: 1px solid var(--border-color);
+}
+
+/* LINK */
+.project-link {
+  font-size: 0.9rem;
+  color: var(--accent);
+  font-weight: 500;
+}
+/* ===== FOOTER ===== */
+.footer {
+  margin-top: 100px;
+  padding: 40px 20px;
+  border-top: 1px solid var(--border-color);
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+.nav-links a {
+  color: var(--text-muted);
+}
+
+.nav-links a.active {
+  color: var(--text-main);
+}
+section {
+  margin-bottom: 40px;
+}
+/* ===== EXPERIENCE ===== */
+
+.experience-card {
+  margin-top: 40px;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.experience-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.experience-date {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.experience-company {
+  margin-top: 5px;
+  font-weight: 500;
+  color: var(--accent);
+}
+
+.experience-list {
+  margin-top: 15px;
+  margin-left: 20px;
+}
+
+.experience-list li {
+  margin-bottom: 8px;
+}
